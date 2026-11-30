@@ -41,7 +41,7 @@ The downloaded files shall be organized as the following hierarchy:
 │   |   ├── inference.py
 ```
 
-First install the packaged virtual environment `pycdo`（[Baidu netdisk](https://pan.baidu.com/s/1cU6HL5_fK3spra6GtTFV5w?pwd=u52l) or [Google netdisk](https://drive.google.com/drive/folders/1eZyNOJUTwFVdG19qEpGQ6ZsZg9Nu-Y4L?usp=sharing)）and activate the virtual environment.
+First install the packaged virtual environment `pycdo`（[Baidu netdisk](https://pan.baidu.com/s/1cU6HL5_fK3spra6GtTFV5w?pwd=u52l)）and activate the virtual environment.
 
 ## News and Updates
 * [2024.09.25] XiHe was presented at [CCF HPC China 2024](https://ccf.org.cn/hpcchina2024).
@@ -55,7 +55,7 @@ First install the packaged virtual environment `pycdo`（[Baidu netdisk](https:/
 
 #### Downloading trained models
 
-Please download the layers 1to22 and 23to33 pre-trained models for 1 to 10 days from [Baidu netdisk](https://pan.baidu.com/s/1cU6HL5_fK3spra6GtTFV5w?pwd=u52l) or [Google netdisk](https://drive.google.com/drive/folders/1eZyNOJUTwFVdG19qEpGQ6ZsZg9Nu-Y4L?usp=sharing).
+Please download the layers 1to22 and 23to33 pre-trained models for 1 to 10 days, 20 days, and 30 days from [Baidu netdisk](https://pan.baidu.com/s/1cU6HL5_fK3spra6GtTFV5w?pwd=u52l).
 
 These models are stored using the ONNX format, and thus can be used via different languages such as Python, C++, C#, Java, etc.
 
@@ -65,7 +65,7 @@ We support [GLORYS12 reanalysis](https://data.marine.copernicus.eu/product/GLOBA
 
 There are two input data files that shall be put under the `input_data/input_surface_data` and `input_data/input_deep_data`, which stores the input data for 1 to 22 layers and 23 to 33 layers respectively. The specific details of layers and variables can be found in the following text. 
 
-We provide an example of preprocessed input data, `input_surface_20190101.npy` and `input_deep_20190101.npy`, which correspond to the [daily means of GLORYS12 reanalysis](https://data.marine.copernicus.eu/product/GLOBAL_MULTIYEAR_PHY_001_030/files?subdataset=cmems_mod_glo_phy_my_0.083deg_P1D-m_202311) data at 2019/01/01. Please download them from [Baidu netdisk](https://pan.baidu.com/s/1cU6HL5_fK3spra6GtTFV5w?pwd=u52l) or [Google netdisk](https://drive.google.com/drive/folders/1eZyNOJUTwFVdG19qEpGQ6ZsZg9Nu-Y4L?usp=sharing).
+We provide an example of preprocessed input data, `input_surface_20190101.npy` and `input_deep_20190101.npy`, which correspond to the [daily means of GLORYS12 reanalysis](https://data.marine.copernicus.eu/product/GLOBAL_MULTIYEAR_PHY_001_030/files?subdataset=cmems_mod_glo_phy_my_0.083deg_P1D-m_202311) data at 2019/01/01. Please download them from [Baidu netdisk](https://pan.baidu.com/s/1cU6HL5_fK3spra6GtTFV5w?pwd=u52l).
 
 #### Inference 
 
